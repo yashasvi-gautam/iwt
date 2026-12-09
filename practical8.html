@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Chitkara Student Portal</title>
+<style>
+body {font-family:Arial; background:#f4f4f4; margin:0;}
+header {background:#b5121b; color:white; text-align:center; padding:20px;}
+nav {background:#222; padding:15px; text-align:center;}
+nav a {color:white; margin:15px; text-decoration:none;}
+section {background:white; margin:20px; padding:20px; border-radius:10px;}
+.card {background:#ffeaea; padding:15px; margin:10px; border-radius:10px;}
+button {background:#b5121b; color:white; padding:10px; border:0; border-radius:5px;}
+input, select {padding:10px; margin:8px; width:80%;}
+footer {background:#222; color:white; text-align:center; padding:15px;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>CHITKARA UNIVERSITY</h1>
+<h2>Student Portal</h2>
+<p>Welcome to Your Dashboard!</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#register">Register</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<h2>Welcome, Student!</h2>
+<div class="card">📚 Explore Your Courses</div>
+<div class="card">📝 Online Registration</div>
+<div class="card">📩 Student Support</div>
+<button onclick="location.href='#courses'">Get Started</button>
+</section>
+
+<section id="courses">
+<h2>Available Courses</h2>
+<ul>
+<li>B.Tech</li>
+<li>BBA</li>
+<li>BCA</li>
+</ul>
+</section>
+
+<section id="register">
+<h2>Student Registration</h2>
+<form onsubmit="event.preventDefault(); alert('Registration Successful!');">
+<input type="text" placeholder="Enter Name" required><br>
+<input type="email" placeholder="Enter Email" required><br>
+<select required>
+<option value="">Select Course</option>
+<option>B.Tech</option>
+<option>BBA</option>
+<option>BCA</option>
+</select><br><br>
+<button type="submit">Register</button>
+<button type="reset">Clear</button>
+</form>
+<p>💡 Please fill all details correctly.</p>
+</section>
+
+<section id="contact">
+<h2>Contact & Feedback</h2>
+<p>Email: info@chitkara.edu.in</p>
+<button onclick="alert('Thank you for your feedback!')">
+Send Feedback</button>
+</section>
+
+<footer>
+<p>© 2026 Chitkara University</p>
+</footer>
+
+</body>
+</html>
